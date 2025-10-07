@@ -1,0 +1,60 @@
+POST http://localhost:3333/users
+Content-Type: application/json
+
+{
+    "nome": "Hon",
+    "email": "Hon@yahoo.com",
+    "senha": "cdkd1234"
+}
+
+###
+POST http://localhost:3333/sessions
+Content-Type: application/json
+
+{
+    "email": "jonh@gmail.com",
+    "senha": "12345678"
+}
+
+###
+POST http://localhost:3333/checkin
+Content-Type: application/json
+
+{
+    "usuario_id": "f83b0ebd-1b36-4b7f-9fd1-4e339803c873",
+    "academia_id": "4a1e2dff-3ccd-427b-b7ff-64c3bf3735ba",
+    "userLatitude": -5.0429952,
+    "userLongitude": -42.8179456
+}
+###
+POST http://localhost:3333/gym
+Content-Type: application/json
+
+{
+    "titulo": "Java GYm",
+    "descricao": "academia para devs",
+    "telefone": "(86)988975545",
+    "latitude": -5.0429952,
+    "logitude": -42.8179456
+}
+
+###
+POST http://localhost:3333/nearby-gyms
+Content-Type: application/json
+
+{
+    "userLatitude": -4.9420585,
+    "userLongitude": -42.7617971
+}
+
+###
+GET http://localhost:3333/checkins-history/f83b0ebd-1b36-4b7f-9fd1-4e339803c873
+
+###
+GET http://localhost:3333/me
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzZTkzMTE4Mi0xZmNlLTQ3NDctOGI4MC1iMGZhYWU5MzNiMmEiLCJpYXQiOjE3NTkyMzkyODl9.vOVuLxVqZfiNvMKgR8Ux3hv458GFT7j1MT458qIxg7g
+
+###
+GET http://localhost:3333/user-metrics
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJiZDRiNGRkOS0yMjIxLTQwNGMtYmE1ZS0yODFhZTIyMzU0OWQiLCJpYXQiOjE3NTk3NzQxNDN9.k4TLp7a3X1UT_Bix5n8ZTpK2bdgQW07L7-10dP3yb_M
+
